@@ -1,6 +1,6 @@
 # 데이터베이스 2026
 
-# Flet 기초
+# Flet 기초 (pip 사용 방법)
 
 https://nano5.notion.site/Flet-34fdaf211d428077aec0f5d2cff2c1a9?source=copy_link
 
